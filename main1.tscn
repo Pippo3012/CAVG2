@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cafevafgpwjgi"]
+
+[ext_resource type="Script" uid="uid://lioevopunshd" path="res://main.gd" id="1_1vgu0"]
+[ext_resource type="PackedScene" uid="uid://dqvc5g2mp8t5y" path="res://bg.tscn" id="1_2lxre"]
+[ext_resource type="PackedScene" uid="uid://bybihxxym73g8" path="res://main_menu.tscn" id="2_11yu7"]
+[ext_resource type="PackedScene" uid="uid://mgi8big8wgsl" path="res://ground.tscn" id="2_a0dvc"]
+[ext_resource type="PackedScene" uid="uid://cevr6lj1l76tg" path="res://pg.tscn" id="3_wk17q"]
+[ext_resource type="PackedScene" uid="uid://dnsannprwsxvy" path="res://HUD.tscn" id="5_wls6j"]
+[ext_resource type="PackedScene" uid="uid://c8mg1nas66lhb" path="res://game_over.tscn" id="6_wcpbv"]
+[ext_resource type="PackedScene" uid="uid://ciwoc5yhidlnl" path="res://pause_menu.tscn" id="7_7chvb"]
+[ext_resource type="AudioStream" uid="uid://bs43q86k466qf" path="res://daviddumaisaudio-metal-dagger-hit-185444.mp3" id="9_wsu4f"]
+[ext_resource type="AudioStream" uid="uid://doly5jksdm466" path="res://freesound_community-dagger_drawn-106059.mp3" id="10_24rtc"]
+
+[node name="main" type="Node" unique_id=1867699256]
+script = ExtResource("1_1vgu0")
+
+[node name="Bg" parent="." unique_id=1860598103 instance=ExtResource("1_2lxre")]
+
+[node name="Ground" parent="." unique_id=1001237883 instance=ExtResource("2_a0dvc")]
+process_mode = 1
+position = Vector2(-2, 2)
+
+[node name="Felipe" parent="." unique_id=710184393 instance=ExtResource("3_wk17q")]
+process_mode = 1
+position = Vector2(92, 446)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=865867069]
+position = Vector2(576, 324)
+
+[node name="HUD" parent="." unique_id=712248788 instance=ExtResource("5_wls6j")]
+
+[node name="GameOver" parent="." unique_id=2109400743 instance=ExtResource("6_wcpbv")]
+
+[node name="PauseMenu" parent="." unique_id=2146393631 instance=ExtResource("7_7chvb")]
+process_mode = 0
+
+[node name="MainMenu" parent="." unique_id=1195196083 instance=ExtResource("2_11yu7")]
+
+[node name="Attacksound" type="AudioStreamPlayer" parent="." unique_id=1840806250]
+stream = ExtResource("9_wsu4f")
+volume_db = 6.078
+
+[node name="Tooksound" type="AudioStreamPlayer" parent="." unique_id=794661547]
+stream = ExtResource("10_24rtc")

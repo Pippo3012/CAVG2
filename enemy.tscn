@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://6egtr6rt83sw"]
+
+[ext_resource type="Texture2D" uid="uid://bhmagwlot42q2" path="res://asset/Jungle Asset Pack/Character/sprites/Sprite Sheet di Guerrieri Aztechi della Giungla.png" id="1_7k104"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4gyqm"]
+atlas = ExtResource("1_7k104")
+region = Rect2(0, 682, 384, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qi2p4"]
+atlas = ExtResource("1_7k104")
+region = Rect2(384, 682, 384, 341)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7xaro"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4gyqm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qi2p4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gtrag"]
+size = Vector2(160, 198.5)
+
+[node name="CharacterBody2D" type="Area2D" unique_id=1863923286]
+scale = Vector2(-1, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1752747086]
+texture_filter = 1
+position = Vector2(-2.0000114, 50.633976)
+scale = Vector2(0.738826, 0.7295063)
+sprite_frames = SubResource("SpriteFrames_7xaro")
+frame_progress = 0.9522942
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=31620007]
+position = Vector2(3, 51.25)
+shape = SubResource("RectangleShape2D_gtrag")

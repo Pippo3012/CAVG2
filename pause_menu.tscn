@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ciwoc5yhidlnl"]
+
+[ext_resource type="FontFile" uid="uid://dbadx746hoeqx" path="res://assets2/fonts/ldfcomicsans-font/Ldfcomicsans-jj7l.ttf" id="2_nwcfo"]
+
+[sub_resource type="GDScript" id="GDScript_hdmo1"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=2146393631]
+process_mode = 1
+script = SubResource("GDScript_hdmo1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=418429606]
+offset_right = 1155.0
+offset_bottom = 651.0
+color = Color(0.09048235, 0.09048235, 0.09048235, 0.18431373)
+
+[node name="ResumeButton" type="Button" parent="." unique_id=575538441]
+offset_left = -41.0
+offset_top = -11.0
+offset_right = 1174.0
+offset_bottom = 331.0
+theme_override_fonts/font = ExtResource("2_nwcfo")
+theme_override_font_sizes/font_size = 40
+text = "PRESS ESC TO RESUME"
+
+[node name="MainMenu" type="Button" parent="." unique_id=12452375]
+offset_left = -31.0
+offset_top = 332.0
+offset_right = 1177.0
+offset_bottom = 667.0
+theme_override_fonts/font = ExtResource("2_nwcfo")
+theme_override_font_sizes/font_size = 40
+text = "PRESS HERE TO GO TO MAIN MENU"
+
+[connection signal="pressed" from="ResumeButton" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="MainMenu" to="." method="_on_main_menu_pressed"]

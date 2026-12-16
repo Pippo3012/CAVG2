@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dhiwjlxyt50hn"]
+
+[ext_resource type="Texture2D" uid="uid://l35k6r1bssc8" path="res://asset/Jungle Asset Pack/Character/sprites/image(20261215-095030) (1).png" id="1_1n5yg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gtrag"]
+size = Vector2(205, 142)
+
+[node name="Dagger" type="Area2D" unique_id=532415653]
+texture_filter = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1189074587]
+position = Vector2(-1, 2)
+scale = Vector2(9.355003, 9.041666)
+texture = ExtResource("1_1n5yg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1097190667]
+position = Vector2(-16.5, -7)
+shape = SubResource("RectangleShape2D_gtrag")

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dqvc5g2mp8t5y"]
+
+[ext_resource type="Texture2D" uid="uid://bupnoa26ax0v7" path="res://assets2/img/background/plx-1.png" id="1_36ycx"]
+[ext_resource type="Texture2D" uid="uid://d11q4r8ap1stg" path="res://assets2/img/background/plx-2.png" id="2_plmvg"]
+[ext_resource type="Texture2D" uid="uid://c7b1q6hj7x2td" path="res://assets2/img/background/plx-3.png" id="3_7sudn"]
+[ext_resource type="Texture2D" uid="uid://dcyd56xs36p18" path="res://assets2/img/background/plx-4.png" id="4_b16yh"]
+[ext_resource type="Texture2D" uid="uid://8e0beotaswj" path="res://assets2/img/background/plx-5.png" id="5_twoho"]
+
+[node name="Bg" type="ParallaxBackground" unique_id=1860598103]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=641901902]
+texture = ExtResource("1_36ycx")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1402673655]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=1161287786]
+texture = ExtResource("2_plmvg")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=2130203701]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=1044603190]
+texture = ExtResource("3_7sudn")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=786311154]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=1172799634]
+texture = ExtResource("4_b16yh")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=1331700623]
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=1341023018]
+texture = ExtResource("5_twoho")
+centered = false

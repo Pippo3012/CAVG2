@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://mgi8big8wgsl"]
+
+[ext_resource type="Texture2D" uid="uid://bvmmi1cjqvhmc" path="res://asset/Jungle Asset Pack/parallax background/ground.png" id="1_yh8r4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yh8r4"]
+size = Vector2(2305, 95.5)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1001237883]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2003799199]
+position = Vector2(1153, 600)
+texture = ExtResource("1_yh8r4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1563165570]
+position = Vector2(1154.5, 599.75)
+shape = SubResource("RectangleShape2D_yh8r4")

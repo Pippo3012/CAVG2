@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dnsannprwsxvy"]
+
+[ext_resource type="FontFile" uid="uid://dbadx746hoeqx" path="res://assets2/fonts/ldfcomicsans-font/Ldfcomicsans-jj7l.ttf" id="1_k5de2"]
+[ext_resource type="Texture2D" uid="uid://b750u36oht6fj" path="res://image(20261215-095030) (1).png" id="2_efote"]
+
+[node name="HUD" type="CanvasLayer" unique_id=712248788]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=20750282]
+anchors_preset = -1
+anchor_right = 0.13020833
+anchor_bottom = 0.07561728
+offset_left = 18.0
+offset_top = 7.0
+offset_right = 18.0
+offset_bottom = 7.0
+theme_override_fonts/font = ExtResource("1_k5de2")
+theme_override_font_sizes/font_size = 41
+text = "SCORE:"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HighscoreLabel" type="Label" parent="." unique_id=432873400]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -252.0
+offset_top = 1.0
+offset_right = -7.0
+offset_bottom = 50.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_k5de2")
+theme_override_font_sizes/font_size = 41
+text = "HIGHSCORE:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InputLabel" type="Label" parent="." unique_id=1696321570]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -318.5
+offset_top = -24.5
+offset_right = 318.5
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_k5de2")
+theme_override_font_sizes/font_size = 41
+text = "PRESS SPACEBAR TO START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DaggerIcon" type="TextureRect" parent="." unique_id=1052383921]
+visible = false
+texture_filter = 1
+offset_left = 15.0
+offset_top = 85.0
+offset_right = 175.0
+offset_bottom = 207.0
+texture = ExtResource("2_efote")

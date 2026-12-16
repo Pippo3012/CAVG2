@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bybihxxym73g8"]
+
+[ext_resource type="FontFile" uid="uid://dbadx746hoeqx" path="res://assets2/fonts/ldfcomicsans-font/Ldfcomicsans-jj7l.ttf" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://buc64l6yn7i70" path="res://main_menu.gd" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://dfh8baif8id6m" path="res://assets2/img/background/Titolo Pixel nel Giardino Pluviale.png" id="2_fu7sn"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=1195196083]
+layer = 20
+script = ExtResource("1_7vrkn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469480959]
+position = Vector2(611.75, 321.875)
+scale = Vector2(0.6863021, 0.72181517)
+texture = ExtResource("2_fu7sn")
+
+[node name="Button_manager" type="Control" parent="." unique_id=523218162]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -1.0
+offset_right = 39.0
+offset_bottom = 40.0
+
+[node name="StartGame" type="Button" parent="Button_manager" unique_id=1336160473]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 63.0
+offset_right = 395.0
+offset_bottom = 177.0
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 40
+text = "START GAME"
+
+[node name="Options" type="Button" parent="Button_manager" unique_id=1474812253]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 78.0
+offset_right = 789.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 40
+text = "OPTIONS"
+
+[node name="Quit" type="Button" parent="Button_manager" unique_id=1352460713]
+layout_mode = 0
+offset_left = 897.0
+offset_top = 76.0
+offset_right = 1105.0
+offset_bottom = 167.0
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 40
+text = "QUIT"
+
+[node name="OptionsMenu" type="Panel" parent="." unique_id=1172914396]
+offset_left = 354.0
+offset_top = 201.0
+offset_right = 892.0
+offset_bottom = 518.0
+
+[node name="Label" type="Label" parent="OptionsMenu" unique_id=657092006]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -137.0
+offset_right = 137.0
+offset_bottom = 55.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "Options Menu"
+
+[node name="Back" type="Button" parent="OptionsMenu" unique_id=1897173159]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.0
+offset_top = -63.0
+offset_right = 77.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 40
+text = "Back"
+
+[connection signal="pressed" from="Button_manager/StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="Button_manager/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Button_manager/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="OptionsMenu/Back" to="." method="_on_back_pressed"]
